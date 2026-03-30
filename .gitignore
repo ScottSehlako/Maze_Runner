@@ -1,1 +1,14 @@
-/bin/
+# Compiled files
+*.class
+target/
+bin/
+
+# Eclipse files
+.settings/
+.project
+.classpath
+*.prefs
+
+# OS files
+.DS_Store
+Thumbs.db
